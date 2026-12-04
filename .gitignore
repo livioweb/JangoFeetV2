@@ -1,0 +1,5 @@
+# Local Vagrant state, IDE files, SSH helpers and logs
+.vagrant/
+.idea/
+vagrant-ssh
+*.log
